@@ -1,0 +1,150 @@
+:root {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --text: #1f2328;
+  --muted: #656d76;
+  --line: #d8dee4;
+  --accent: #1a7f5a;
+  --before: #2f6fdb;   /* 課前 */
+  --during: #c2410c;   /* 課中 */
+  --after: #1a7f5a;    /* 課後 */
+  --next: #7c3aed;     /* 下次 */
+  --coach-jiaen: #0e7490;
+  --coach-zhuang: #b45309;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+    "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.wrap { max-width: 760px; margin: 0 auto; padding: 20px 16px 60px; }
+
+a { color: var(--before); }
+
+header.site { margin-bottom: 20px; }
+header.site h1 { margin: 0 0 4px; font-size: 1.6rem; }
+header.site p { margin: 0; color: var(--muted); }
+
+nav.top { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; font-size: .95rem; }
+
+h2 { font-size: 1.2rem; margin: 28px 0 12px; }
+h3 { font-size: 1.05rem; margin: 0 0 8px; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-bottom: 16px;
+}
+
+.card.before { border-left: 5px solid var(--before); }
+.card.during { border-left: 5px solid var(--during); }
+.card.after  { border-left: 5px solid var(--after); }
+.card.next   { border-left: 5px solid var(--next); }
+
+.card.before h2, .card.during h2, .card.after h2, .card.next h2 { margin-top: 0; }
+.card.before h2 { color: var(--before); }
+.card.during h2 { color: var(--during); }
+.card.after h2  { color: var(--after); }
+.card.next h2   { color: var(--next); }
+
+.upcoming { background: #f5f0ff; border-color: #d9c9fb; }
+.upcoming .label { color: var(--next); font-weight: 700; font-size: .9rem; }
+
+dl.kv { margin: 0; }
+dl.kv dt { font-weight: 700; margin-top: 10px; }
+dl.kv dt:first-child { margin-top: 0; }
+dl.kv dd { margin: 2px 0 0; }
+dl.kv ul, dl.kv ol { margin: 4px 0; padding-left: 1.3em; }
+
+.tag {
+  display: inline-block;
+  padding: 1px 10px;
+  border-radius: 999px;
+  font-size: .85rem;
+  font-weight: 600;
+  color: #fff;
+  white-space: nowrap;
+}
+.tag.佳恩 { background: var(--coach-jiaen); }
+.tag.小莊 { background: var(--coach-zhuang); }
+
+.status { font-size: .85rem; font-weight: 600; padding: 1px 8px; border-radius: 6px; white-space: nowrap; }
+.status.todo  { background: #fde8e8; color: #b42318; }
+.status.doing { background: #fff4d6; color: #93650b; }
+.status.done  { background: #dcfae6; color: #067647; }
+
+.muted { color: var(--muted); }
+.placeholder { color: var(--muted); font-style: italic; }
+
+/* 篩選 */
+.filters { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+.filters button {
+  border: 1px solid var(--line);
+  background: var(--card);
+  border-radius: 999px;
+  padding: 4px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+.filters button[aria-pressed="true"] { background: var(--text); color: #fff; border-color: var(--text); }
+
+/* 目錄 */
+ol.toc { list-style: none; margin: 0; padding: 0; }
+ol.toc li { border-bottom: 1px dashed var(--line); }
+ol.toc li:last-child { border-bottom: 0; }
+ol.toc a {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 2px;
+  text-decoration: none;
+  color: inherit;
+}
+ol.toc a:hover .topic { text-decoration: underline; }
+ol.toc .date { font-variant-numeric: tabular-nums; font-weight: 600; }
+ol.toc li[hidden] { display: none; }
+
+/* 影片連結 */
+.video-link {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 8px;
+  background: #fde8e1;
+  color: var(--during);
+  font-weight: 600;
+  text-decoration: none;
+}
+.video-link:hover { background: #fbd5c8; }
+
+/* 清單分兩欄，減少行數 */
+ul.cols2 { columns: 2; column-gap: 24px; }
+ul.cols2 li { break-inside: avoid; }
+@media (max-width: 420px) { ul.cols2 { columns: 1; } }
+
+/* 上一堂/下一堂 */
+.pager { display: flex; justify-content: space-between; gap: 12px; margin-top: 24px; font-size: .95rem; }
+
+/* 問題追蹤表 */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--card); font-size: .95rem; }
+th, td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: #eef1f4; white-space: nowrap; }
+
+footer { margin-top: 40px; font-size: .85rem; color: var(--muted); }
+
+@media print {
+  body { background: #fff; }
+  nav.top, .filters, .pager { display: none; }
+  .card { break-inside: avoid; }
+}

@@ -1,1 +1,70 @@
-TEST
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>羽球上課紀錄</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/filter.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site">
+    <h1>🏸 羽球上課紀錄</h1>
+    <p>課前知道方向 → 課中專心練 → 課後回饋追蹤</p>
+  </header>
+
+  <nav class="top">
+    <a href="index.html">目錄</a>
+    <a href="issues.html">技術問題追蹤</a>
+  </nav>
+
+  <!-- ===== 下次課程（每次上完課更新這張卡片） ===== -->
+  <section class="card upcoming">
+    <div class="label">下次課程 · 課前預習</div>
+    <h3>2026-12-22（二，預計）<span class="tag 佳恩">佳恩</span></h3>
+    <dl class="kv">
+      <dt>今天練</dt>
+      <dd>Y 字形步伐
+        <ul>
+          <li>5 號位高遠 → 回中</li>
+          <li>6 號位高遠 → 回中</li>
+          <li>1 號位（教練放小球）→ 回中</li>
+        </ul>
+      </dd>
+      <dt>練習目的</dt>
+      <dd>回中步伐、後場斜線高遠</dd>
+      <dt>課前回顧</dt>
+      <dd>高遠球左腳轉腰、揮完弓箭步、架拍手腕與拍頭方向、放完小球要墊步
+        — <a href="lessons/2026-12-15-佳恩.html">看上一堂紀錄與影片</a></dd>
+    </dl>
+  </section>
+
+  <!-- ===== 課程目錄（新的放最上面） ===== -->
+  <h2>課程目錄</h2>
+  <div class="filters" role="group" aria-label="依教練篩選">
+    <button type="button" data-filter="全部" aria-pressed="true">全部</button>
+    <button type="button" data-filter="佳恩" aria-pressed="false">佳恩</button>
+    <button type="button" data-filter="小莊" aria-pressed="false">小莊</button>
+  </div>
+
+  <div class="card">
+    <ol class="toc">
+      <li data-coach="佳恩">
+        <a href="lessons/2026-12-15-佳恩.html">
+          <span class="date">2026-12-15</span>
+          <span class="tag 佳恩">佳恩</span>
+          <span class="topic">高遠球轉腰、弓箭步、架拍方向；放小球後墊步</span>
+        </a>
+      </li>
+    </ol>
+  </div>
+
+  <footer>
+    新增一堂課：複製 <code>lessons/_template.html</code> → 填寫 → 在上面目錄加一列、更新「下次課程」卡片 → 更新技術問題追蹤。
+  </footer>
+
+</div>
+</body>
+</html>

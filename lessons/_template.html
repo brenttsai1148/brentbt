@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!--
+  新增一堂課的步驟：
+  1. 複製這個檔案，改名為 YYYY-MM-DD-教練.html（例：2026-12-22-佳恩.html）
+  2. 把下面所有「YYYY-MM-DD」「教練」「VIDEO_ID」換掉，填入內容
+     （YouTube 網址 https://www.youtube.com/watch?v=XXXX 的 XXXX 就是 VIDEO_ID）
+  3. index.html：目錄最上面加一列、更新「下次課程」卡片
+  4. 上一堂內頁底部的「下一堂」改成連到這一頁；本頁「上一堂」連回去
+  5. issues.html：更新問題狀態、加入新問題
+-->
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YYYY-MM-DD 教練 · 羽球上課紀錄</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="top">
+    <a href="../index.html">← 回目錄</a>
+    <a href="../issues.html">技術問題追蹤</a>
+  </nav>
+
+  <header class="site">
+    <!-- 教練標籤 class 用「佳恩」或「小莊」 -->
+    <h1>YYYY-MM-DD（週） <span class="tag 佳恩">教練</span></h1>
+    <p>一句話主題</p>
+  </header>
+
+  <!-- ===== 課前（上課前填，教練給的方向） ===== -->
+  <section class="card before">
+    <h2>課前</h2>
+    <dl class="kv">
+      <dt>今天練</dt>
+      <dd>例：正手擋球 + 抽球</dd>
+      <dt>目前症狀</dt>
+      <dd>例：肩膀過硬</dd>
+      <dt>課前回顧（上次重點）</dt>
+      <dd>
+        <ul>
+          <li></li>
+        </ul>
+      </dd>
+      <dt>預期目標</dt>
+      <dd></dd>
+    </dl>
+  </section>
+
+  <!-- ===== 課中 ===== -->
+  <section class="card during">
+    <h2>課中</h2>
+    <p><a class="video-link" href="https://www.youtube.com/watch?v=VIDEO_ID" target="_blank" rel="noopener">▶ 觀看上課錄影（YouTube）</a></p>
+    <dl class="kv">
+      <dt>教練提醒動作要領</dt>
+      <dd>
+        <ul>
+          <li></li>
+        </ul>
+      </dd>
+    </dl>
+  </section>
+
+  <!-- ===== 課後（上完課自己整理） ===== -->
+  <section class="card after">
+    <h2>課後</h2>
+    <dl class="kv">
+      <dt>1. 今天實際練了什麼？</dt>
+      <dd></dd>
+      <dt>2. 哪些地方有改善？</dt>
+      <dd></dd>
+      <dt>3. 哪些問題還需要繼續加強？</dt>
+      <dd>
+        <ul class="cols2">
+          <li></li>
+        </ul>
+      </dd>
+      <dt>4. 有沒有達到原本預期的目標？</dt>
+      <dd></dd>
+    </dl>
+  </section>
+
+  <!-- ===== 下次課程 ===== -->
+  <section class="card next">
+    <h2>下次課程</h2>
+    <dl class="kv">
+      <dt>內容</dt>
+      <dd></dd>
+      <dt>練習目的</dt>
+      <dd></dd>
+    </dl>
+  </section>
+
+  <nav class="pager">
+    <a href="上一堂檔名.html">← 上一堂</a>
+    <span class="muted">下一堂 →（尚未上課）</span>
+  </nav>
+
+</div>
+</body>
+</html>

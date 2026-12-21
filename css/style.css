@@ -127,6 +127,15 @@ ol.toc li[hidden] { display: none; }
 }
 .video-link:hover { background: #fbd5c8; }
 
+/* 補充技術筆記 */
+.card.notes { border-left: 5px solid #64748b; }
+.card.notes h2 { margin-top: 0; color: #475569; }
+.card.notes h3 { margin-top: 18px; }
+.card.notes ol, .card.notes > ul { margin: 4px 0; padding-left: 1.4em; }
+.key { background: #fff7e0; border-radius: 6px; padding: 8px 12px; font-weight: 600; }
+ul.check { list-style: none; padding-left: 0 !important; }
+ul.check li::before { content: "☐ "; color: var(--muted); }
+
 /* 清單分兩欄，減少行數 */
 ul.cols2 { columns: 2; column-gap: 24px; }
 ul.cols2 li { break-inside: avoid; }
